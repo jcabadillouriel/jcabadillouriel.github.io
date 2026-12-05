@@ -20,13 +20,18 @@ nav_order: 3
 #### Master students
 
 - José Luis Sánchez
-- Lucía Jimeno
 - Victoriano Garrido
+
+#### JAE Intro students
+
+- Alejandro Estupiñán
 
 #### Alumni
 
 - Carlos Sagaseta Pagán (Master student — <a href='https://hdl.handle.net/10016/49985'>thesis</a>)
 - Shreya Satsangi (Master student — <a href='https://digital.csic.es/handle/10261/428480'>thesis</a>)
+- Lucía Jimeno (Master student)
+- <a href='https://scholar.google.com/citations?user=ZnEOhN4AAAAJ'>Nelson Rivas</a> (JAE Intro student)
 
 ***
 
